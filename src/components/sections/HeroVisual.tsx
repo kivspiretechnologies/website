@@ -17,7 +17,7 @@ export default function HeroVisual() {
         height={800}
         fetchPriority="high"
         className="absolute top-1/2 left-1/2 w-[64%] -translate-x-1/2 -translate-y-1/2 animate-float drop-shadow-[0_0_40px_rgba(47,107,255,.5)]"
-        src="/images/favicon.svg?v=2"
+        src={`${import.meta.env.BASE_URL}images/favicon.svg?v=2`}
       />
 
       <div className="absolute top-[6%] left-[2%] animate-float flex items-center gap-2 rounded-full border border-line bg-surface/80 px-3.5 py-2 text-xs font-medium backdrop-blur-md">

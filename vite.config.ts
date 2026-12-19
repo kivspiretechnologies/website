@@ -18,6 +18,7 @@ export default defineConfig(async ({ mode }) => {
   }
 
   return {
+    base: process.env.GITHUB_PAGES === 'true' ? '/website/' : '/',
     plugins,
     server: { host: true, allowedHosts: true as const },
     envPrefix: ['VITE_', 'NEXT_PUBLIC_'],

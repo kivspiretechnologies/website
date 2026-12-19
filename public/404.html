@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting...</title>
+  </head>
+  <body>
+    <script>
+      (function () {
+        var base = '/website/';
+        var path = window.location.pathname.slice(base.length);
+        var query = window.location.search.slice(1);
+        var hash = window.location.hash.slice(1);
+        var redirect =
+          base +
+          '?p=' +
+          encodeURIComponent(path) +
+          (query ? '&q=' + encodeURIComponent(query) : '') +
+          (hash ? '&h=' + encodeURIComponent(hash) : '');
+        window.location.replace(redirect);
+      })();
+    </script>
+  </body>
+</html>

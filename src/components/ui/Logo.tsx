@@ -19,7 +19,7 @@ export default function Logo({ className = '', markClassName = 'h-9 w-auto' }: L
         width={1200}
         height={800}
         className={markClassName}
-        src="/images/favicon.svg?v=2"
+        src={`${import.meta.env.BASE_URL}images/favicon.svg?v=2`}
       />
       <span className="flex flex-col leading-none">
         <span className="font-display text-xl font-bold tracking-[0.08em] text-fg">KIVSPIRE</span>
